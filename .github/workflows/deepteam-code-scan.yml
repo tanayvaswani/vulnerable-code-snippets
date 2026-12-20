@@ -36,7 +36,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install "deepteam[claude-code]"
-      - name: Scan & comment as deepteam[bot]
+      - name: Scan & comment
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           CONFIDENT_BASE_URL: "https://api.confident-ai.com"
